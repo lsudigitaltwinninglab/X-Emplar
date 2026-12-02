@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dc1774xkot8kj"]
+
+[ext_resource type="Script" uid="uid://dyfd6a6a6r6ck" path="res://NPCS/base_npc.gd" id="1_6flwm"]
+
+[node name="BaseNPC" type="CharacterBody3D" unique_id=2038131410]
+script = ExtResource("1_6flwm")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=2055339248]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1411555863]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1028496363]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1606016124]
+
+[node name="Label3D" type="Label3D" parent="." unique_id=748893971]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=275687684]

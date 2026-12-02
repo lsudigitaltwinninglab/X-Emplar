@@ -20,6 +20,7 @@
 [ext_resource type="FontFile" uid="uid://urwk0s27erx0" path="res://Font/OriginalSurfer-Regular.ttf" id="18_t6yog"]
 [ext_resource type="Script" uid="uid://bp3rtf00u7bae" path="res://OverworldScenes/Scenes/minigame_portal_gratitude_journal.gd" id="18_vgmwn"]
 [ext_resource type="Script" uid="uid://cw8sonb31lrj0" path="res://OverworldScenes/Scenes/school_entrance.gd" id="20_5pcdj"]
+[ext_resource type="PackedScene" uid="uid://yefxu1yeob0s" path="res://NPCS/principal.tscn" id="21_tplks"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3eot6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -58,7 +59,7 @@ _data = {
 }
 
 [sub_resource type="QuadMesh" id="QuadMesh_dqfpf"]
-size = Vector2(1.534654, 1.534654)
+size = Vector2(1.9187404, 1.534654)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_38kbm"]
 render_priority = 10
@@ -307,6 +308,9 @@ destination_scene = "uid://cdxvb3k76jpl2"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SchoolEntrance" unique_id=1014439364]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0.5)
 shape = SubResource("BoxShape3D_t6yog")
+
+[node name="Principal" parent="." unique_id=2038131410 instance=ExtResource("21_tplks")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 3.1000001, -28.900002)
 
 [connection signal="body_entered" from="Interactable/Area3D" to="Interactable" method="_on_area_3d_body_entered"]
 [connection signal="body_exited" from="Interactable/Area3D" to="Interactable" method="_on_area_3d_body_exited"]
