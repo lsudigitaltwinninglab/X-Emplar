@@ -6,6 +6,7 @@
 script = ExtResource("1_6flwm")
 
 [node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=2055339248]
+alpha_cut = 1
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1411555863]
 

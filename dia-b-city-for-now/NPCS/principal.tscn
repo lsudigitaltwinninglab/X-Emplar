@@ -522,6 +522,8 @@ animations = [{
 }]
 
 [node name="Principal" unique_id=2038131410 instance=ExtResource("1_6p6et")]
+npc_name = "Principal"
+starting_animation = "principal_idle_side"
 
 [node name="AnimatedSprite3D" parent="." index="0" unique_id=2055339248]
 billboard = 1
